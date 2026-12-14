@@ -300,7 +300,19 @@ section{scroll-margin-top:72px}
   .chat-fab .lbl{display:none}
   .chat-fab{width:56px;padding:0;justify-content:center}
 }
+
+.faq-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(32px,6vw,96px);align-items:start}
+.faq-list{border-top:1px solid var(--line)}
+.faq-list details{border-bottom:1px solid var(--line)}
+.faq-list summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font:400 clamp(18px,1.6vw,21px)/1.35 var(--head);color:var(--ink)}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{content:"+";flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--sky-50);color:var(--sky-700);font:500 18px/1 var(--body);transition:transform .25s}
+.faq-list details[open] summary::after{transform:rotate(45deg)}
+.faq-list details p{margin:0 0 22px;color:var(--ink-2);max-width:62ch}
+@media (max-width:860px){.faq-grid{grid-template-columns:1fr}}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LodgingBusiness", "name": "The Mayflower Cottage", "description": "A bright, beautifully finished studio cottage in Te Anau, Fiordland, a short walk to the lake, shops and restaurants.", "url": "https://themayflowercottage.vercel.app/", "image": "https://themayflowercottage.vercel.app/img/exterior-1920.jpg", "telephone": "+64 27 213 5145", "email": "diannetodd9@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "53A Mokonui Street", "addressLocality": "Te Anau", "addressRegion": "Southland", "addressCountry": "NZ"}, "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": "Free parking", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Kitchenette", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Step-free bathroom", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Heat pump", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Private garden courtyard", "value": true}], "sameAs": ["https://www.facebook.com/p/The-Mayflower-Cottage-61553973215880/"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many guests can stay?", "acceptedAnswer": {"@type": "Answer", "text": "The cottage has a king-size bed and is set up for 2 guests, so it's ideal for couples."}}, {"@type": "Question", "name": "Is there parking?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, there's parking at the back of the house."}}, {"@type": "Question", "name": "Can I cook at the cottage?", "acceptedAnswer": {"@type": "Answer", "text": "There's a kitchenette with a fridge, sink, kettle and dishwasher, plus a dining table for two. Te Anau's restaurants are also an easy walk away."}}, {"@type": "Question", "name": "Is the bathroom accessible?", "acceptedAnswer": {"@type": "Answer", "text": "The bathroom is step-free, with a walk-in shower, fold-down shower seat and grab rails. If you have specific access needs, please check the details with Dianne before booking."}}, {"@type": "Question", "name": "How far is it from the lake and town?", "acceptedAnswer": {"@type": "Answer", "text": "The cottage is on a quiet street in Te Anau, with the lakefront, groceries, shops and restaurants all within an easy walk."}}, {"@type": "Question", "name": "Is it a good base for Milford Sound?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Te Anau is the gateway to Fiordland, so Milford Sound and Doubtful Sound cruises, the Kepler Track and the glowworm caves are all close by."}}, {"@type": "Question", "name": "What are the check-in and check-out times?", "acceptedAnswer": {"@type": "Answer", "text": "Dianne confirms check-in and check-out times when you book."}}, {"@type": "Question", "name": "How do I book?", "acceptedAnswer": {"@type": "Answer", "text": "Choose your dates in the Booking section above and tap \"Check availability\". It opens an email to Dianne with your dates. You can also call her on +64 27 213 5145."}}]}</script>
 </head>
 <body>
 
@@ -315,6 +327,7 @@ section{scroll-margin-top:72px}
       <li><a href="#cottage">Cottage</a></li>
       <li><a href="#spaces">Spaces</a></li>
       <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#faq">Questions</a></li>
       <li><a href="#location">Location</a></li>
       <li><a href="#booking" class="btn">Book your stay</a></li>
     </ul>
@@ -484,6 +497,26 @@ section{scroll-margin-top:72px}
     <div class="book-split">
       <a class="card" href="#booking"><div class="ph"><img src="/img/lounge-960.jpg" alt="Open-plan living space" loading="lazy" width="960" height="640"></div><div class="meta"><div><b style="font-weight:500">The Mayflower Cottage</b><small>1 king bed | 2 sleeps</small></div><span class="go"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div></a>
       <a class="card" href="#location"><div class="ph"><img src="/img/kitchenette-960.jpg" alt="Kitchenette opening to the living area" loading="lazy" width="960" height="640"></div><div class="meta"><div><b style="font-weight:500">Self-contained studio</b><small>Kitchenette | Private entrance | Parking</small></div><span class="go"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq" aria-labelledby="faq-title">
+  <div class="wrap faq-grid">
+    <div class="rv">
+      <p class="eyebrow">Guest questions</p>
+      <h2 class="big" id="faq-title">Good to know<br>before you stay</h2>
+      <p class="lead" style="margin-top:20px">Answers to the questions guests ask most. Anything else, Dianne is happy to help.</p>
+    </div>
+    <div class="faq-list rv">
+        <details><summary>How many guests can stay?</summary><p>The cottage has a king-size bed and is set up for 2 guests, so it's ideal for couples.</p></details>
+        <details><summary>Is there parking?</summary><p>Yes, there's parking at the back of the house.</p></details>
+        <details><summary>Can I cook at the cottage?</summary><p>There's a kitchenette with a fridge, sink, kettle and dishwasher, plus a dining table for two. Te Anau's restaurants are also an easy walk away.</p></details>
+        <details><summary>Is the bathroom accessible?</summary><p>The bathroom is step-free, with a walk-in shower, fold-down shower seat and grab rails. If you have specific access needs, please check the details with Dianne before booking.</p></details>
+        <details><summary>How far is it from the lake and town?</summary><p>The cottage is on a quiet street in Te Anau, with the lakefront, groceries, shops and restaurants all within an easy walk.</p></details>
+        <details><summary>Is it a good base for Milford Sound?</summary><p>Yes. Te Anau is the gateway to Fiordland, so Milford Sound and Doubtful Sound cruises, the Kepler Track and the glowworm caves are all close by.</p></details>
+        <details><summary>What are the check-in and check-out times?</summary><p>Dianne confirms check-in and check-out times when you book.</p></details>
+        <details><summary>How do I book?</summary><p>Choose your dates in the Booking section above and tap “Check availability”. It opens an email to Dianne with your dates. You can also call her on +64 27 213 5145.</p></details>
     </div>
   </div>
 </section>
